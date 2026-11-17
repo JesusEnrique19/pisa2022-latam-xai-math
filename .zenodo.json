@@ -1,0 +1,22 @@
+{
+  "title": "Beyond socioeconomic status: explainable machine learning of modifiable factors in mathematics achievement across 12 Latin American countries (PISA 2022) - analysis code",
+  "upload_type": "software",
+  "description": "Reproducible Python pipeline: extraction of PISA 2022 Latin American data, reproduction of published OECD means (plausible values x Fay-BRR), design-based linear baseline, XGBoost/LightGBM with school-grouped and leave-one-country-out validation, SHAP importance with stability analysis, sensitivity analyses and figures.",
+  "creators": [
+    {
+      "name": "Andrade Andrade, Jesús Enrique",
+      "orcid": "0009-0007-8738-0278",
+      "affiliation": "Independent Researcher, Riobamba, Ecuador"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "PISA 2022",
+    "Latin America",
+    "mathematics achievement",
+    "explainable machine learning",
+    "SHAP",
+    "XGBoost"
+  ],
+  "access_right": "open"
+}

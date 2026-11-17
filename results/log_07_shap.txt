@@ -1,0 +1,73 @@
+PV1MATH SHAP done
+PV2MATH SHAP done
+PV3MATH SHAP done
+PV4MATH SHAP done
+PV5MATH SHAP done
+PV6MATH SHAP done
+PV7MATH SHAP done
+PV8MATH SHAP done
+PV9MATH SHAP done
+PV10MATH SHAP done
+bootstrap 10
+bootstrap 20
+bootstrap 30
+bootstrap 40
+bootstrap 50
+                                          label                block  mean_abs_shap  sd_across_pv  top10_pv_count  top10_seed_count  top10_boot_share  perm_importance_R2_drop  rank_shap  rank_perm  robust_top10
+SCH_ESCS                       School mean ESCS               School         16.778         0.195              10                 5              1.00                    0.123          1          1          True
+MATHEFF     Math self-efficacy (formal/applied)       Math attitudes          8.339         0.105              10                 5              1.00                    0.043          2          2          True
+FEMALE                                   Female              Context          6.821         0.138              10                 5              1.00                    0.022          3          4          True
+WORKPAY                   Paid work (days/week)           Behaviours          6.165         0.151              10                 5              1.00                    0.018          4          5          True
+ESCS                Socioeconomic status (ESCS)              Context          5.927         0.126              10                 5              1.00                    0.025          5          3          True
+EXERPRAC             Exercise/sport (days/week)           Behaviours          4.970         0.118              10                 5              1.00                    0.015          6          8          True
+CURIOAGR                              Curiosity      Socio-emotional          4.781         0.157              10                 5              1.00                    0.016          7          7          True
+ANXMAT                      Mathematics anxiety       Math attitudes          4.607         0.121              10                 5              1.00                    0.018          8          6          True
+COGACMCO    Cognitive activation: math thinking  Classroom practices          3.504         0.132               9                 5              0.86                    0.006          9         14          True
+RELATST            Student-teacher relationship  Classroom practices          3.435         0.156               6                 0              0.46                    0.008         10         11         False
+BELONG                       Sense of belonging       School climate          3.360         0.171               5                 5              0.68                    0.009         11          9         False
+DURECEC      Years in early childhood education              Context          3.003         0.127               0                 0              0.00                    0.005         12         18         False
+MISSSC               Missed >3 months of school           Behaviours          2.910         0.166               0                 0              0.00                    0.008         13         12         False
+COGACRCO        Cognitive activation: reasoning  Classroom practices          2.753         0.188               0                 0              0.00                    0.006         14         15         False
+EMOCOAGR                      Emotional control      Socio-emotional          2.611         0.175               0                 0              0.00                    0.006         15         13         False
+FEELSAFE                           Feeling safe       School climate          2.602         0.134               0                 0              0.00                    0.004         16         21         False
+TARDYSD                           Arriving late           Behaviours          2.508         0.118               0                 0              0.00                    0.009         17         10         False
+MATHEF21         Math self-efficacy (reasoning)       Math attitudes          2.244         0.117               0                 0              0.00                    0.005         18         20         False
+BULLIED                           Being bullied       School climate          2.241         0.132               0                 0              0.00                    0.005         19         17         False
+SCHSIZE                             School size               School          2.054         0.084               0                 0              0.00                    0.004         20         24         False
+SKIPPING                       Skipping classes           Behaviours          1.982         0.125               0                 0              0.00                    0.005         21         19         False
+DISCLIM                    Disciplinary climate  Classroom practices          1.952         0.173               0                 0              0.00                    0.003         22         28         False
+EXPO21ST            Exposure to reasoning tasks  Classroom practices          1.874         0.145               0                 0              0.00                    0.004         23         25         False
+WORKHOME             Household work (days/week)           Behaviours          1.788         0.111               0                 0              0.00                    0.004         24         23         False
+TEACHSUP                        Teacher support  Classroom practices          1.724         0.139               0                 0              0.00                    0.003         25         26         False
+AGE                                         Age              Context          1.692         0.142               0                 0              0.00                    0.001         26         32         False
+STUDYHMW                   Homework (days/week)           Behaviours          1.633         0.096               0                 0              0.00                    0.003         27         27         False
+IMMIG                      Immigrant background              Context          1.518         0.108               0                 0              0.00                    0.005         28         16         False
+EXPOFA         Exposure to formal/applied tasks  Classroom practices          1.480         0.067               0                 0              0.00                    0.004         29         22         False
+PRIVATE                          Private school               School          1.395         0.154               0                 0              0.00                    0.001         30         30         False
+COMMSIZE                         Community size               School          1.364         0.086               0                 0              0.00                    0.001         31         29         False
+STRATIO                   Student-teacher ratio               School          0.920         0.062               0                 0              0.00                    0.001         32         31         False
+EDUSHORT                  Shortage of materials               School          0.827         0.088               0                 0              0.00                    0.000         33         34         False
+STAFFSHORT                    Shortage of staff               School          0.612         0.055               0                 0              0.00                    0.000         34         33         False
+
+Spearman(SHAP rank, permutation rank) = 0.929
+block
+School                 0.213
+Behaviours             0.195
+Context                0.169
+Classroom practices    0.149
+Math attitudes         0.135
+School climate         0.073
+Socio-emotional        0.066
+
+Cross-country Spearman of SHAP rankings: median 0.916, min 0.834, max 0.981
+    var1     var2  mean_abs_interaction
+ MATHEFF SCH_ESCS                 1.747
+  ANXMAT  MATHEFF                 1.335
+ MATHEFF MATHEF21                 1.196
+ MATHEFF COGACMCO                 1.105
+CURIOAGR SCH_ESCS                 0.932
+    ESCS  WORKPAY                 0.928
+ MATHEFF  WORKPAY                 0.844
+    ESCS SCH_ESCS                 0.803
+COGACMCO SCH_ESCS                 0.797
+SKIPPING  TARDYSD                 0.789

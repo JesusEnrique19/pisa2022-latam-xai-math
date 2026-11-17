@@ -1,0 +1,35 @@
+,label,block,mean,sd,missing_pct
+ESCS,Socioeconomic status (ESCS),Context,-1.01,1.22,2.73
+FEMALE,Female,Context,0.51,0.5,0.0
+AGE,Age,Context,15.8,0.29,0.0
+IMMIG,Immigrant background,Context,1.04,0.28,7.9
+DURECEC,Years in early childhood education,Context,2.24,1.31,21.23
+ANXMAT,Mathematics anxiety,Math attitudes,0.56,1.08,29.93
+MATHEFF,Math self-efficacy (formal/applied),Math attitudes,-0.66,1.14,34.08
+MATHEF21,Math self-efficacy (reasoning),Math attitudes,0.07,1.01,39.11
+CURIOAGR,Curiosity,Socio-emotional,0.23,1.11,15.38
+EMOCOAGR,Emotional control,Socio-emotional,-0.01,1.01,19.34
+TEACHSUP,Teacher support,Classroom practices,0.5,1.09,20.6
+DISCLIM,Disciplinary climate,Classroom practices,-0.02,0.98,19.05
+COGACRCO,Cognitive activation: reasoning,Classroom practices,0.09,1.15,23.43
+COGACMCO,Cognitive activation: math thinking,Classroom practices,0.41,1.09,35.33
+EXPOFA,Exposure to formal/applied tasks,Classroom practices,0.06,1.03,26.02
+EXPO21ST,Exposure to reasoning tasks,Classroom practices,0.27,1.1,27.69
+RELATST,Student-teacher relationship,Classroom practices,0.31,1.11,9.04
+BELONG,Sense of belonging,School climate,-0.2,0.98,9.78
+BULLIED,Being bullied,School climate,-0.23,1.02,9.04
+FEELSAFE,Feeling safe,School climate,-0.19,1.02,8.8
+SKIPPING,Skipping classes,Behaviours,0.4,0.49,6.61
+TARDYSD,Arriving late,Behaviours,0.66,0.74,9.92
+MISSSC,Missed >3 months of school,Behaviours,0.14,0.35,5.46
+WORKPAY,Paid work (days/week),Behaviours,2.51,3.37,10.81
+WORKHOME,Household work (days/week),Behaviours,5.85,3.59,9.24
+STUDYHMW,Homework (days/week),Behaviours,6.46,3.2,8.36
+EXERPRAC,Exercise/sport (days/week),Behaviours,5.25,3.74,9.29
+PRIVATE,Private school,School,0.21,0.41,14.57
+COMMSIZE,Community size,School,3.03,1.32,6.45
+SCHSIZE,School size,School,821.02,815.03,9.3
+STRATIO,Student-teacher ratio,School,20.79,13.52,12.77
+STAFFSHORT,Shortage of staff,School,0.15,1.19,7.34
+EDUSHORT,Shortage of materials,School,0.25,1.34,7.28
+SCH_ESCS,School mean ESCS,School,-1.01,0.79,0.22

@@ -1,0 +1,226 @@
+[
+ {
+  "key": "oecd2023vol1",
+  "doi": "10.1787/53f23881-en",
+  "status": "OK",
+  "year": 2023,
+  "title": "PISA 2022 Results (Volume I): The State of Learning and Equity in Education",
+  "container": "OECD Publishing"
+ },
+ {
+  "key": "oecd2024tech",
+  "doi": "10.1787/01820d6d-en",
+  "status": "OK",
+  "year": 2024,
+  "title": "PISA 2022 Technical Report",
+  "container": "OECD Publishing"
+ },
+ {
+  "key": "oecd2024vol5",
+  "doi": "10.1787/c2e44201-en",
+  "status": "OK",
+  "year": 2024,
+  "title": "PISA 2022 Results (Volume V): Learning Strategies and Attitudes for Life",
+  "container": "OECD Publishing"
+ },
+ {
+  "key": "lundberg2020",
+  "doi": "10.1038/s42256-019-0138-9",
+  "status": "OK",
+  "year": 2020,
+  "title": "From local explanations to global understanding with explainable AI for trees",
+  "container": "Nature Machine Intelligence"
+ },
+ {
+  "key": "chen2016",
+  "doi": "10.1145/2939672.2939785",
+  "status": "OK",
+  "year": 2016,
+  "title": "XGBoost: A Scalable Tree Boosting System",
+  "container": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining"
+ },
+ {
+  "key": "akiba2019",
+  "doi": "10.1145/3292500.3330701",
+  "status": "OK",
+  "year": 2019,
+  "title": "Optuna: A Next-generation Hyperparameter Optimization Framework",
+  "container": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining"
+ },
+ {
+  "key": "rubin1987",
+  "doi": "10.1002/9780470316696",
+  "status": "OK",
+  "year": 1987,
+  "title": "Multiple Imputation for Nonresponse in Surveys",
+  "container": "Wiley Series in Probability and Statistics"
+ },
+ {
+  "key": "collins2024",
+  "doi": "10.1136/bmj-2023-078378",
+  "status": "OK",
+  "year": 2024,
+  "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
+  "container": "BMJ"
+ },
+ {
+  "key": "rutkowski2010",
+  "doi": "10.3102/0013189X10363170",
+  "status": "OK",
+  "year": 2010,
+  "title": "International Large-Scale Assessment Data: Issues in Secondary Analysis and Reporting",
+  "container": "Educational Researcher"
+ },
+ {
+  "key": "bandura1977",
+  "doi": "10.1037/0033-295X.84.2.191",
+  "status": "OK",
+  "year": 1977,
+  "title": "Self-efficacy: Toward a unifying theory of behavioral change",
+  "container": "Psychological Review"
+ },
+ {
+  "key": "ashcraft2002",
+  "doi": "10.1111/1467-8721.00196",
+  "status": "OK",
+  "year": 2002,
+  "title": "Math Anxiety: Personal, Educational, and Cognitive Consequences",
+  "container": "Current Directions in Psychological Science"
+ },
+ {
+  "key": "sirin2005",
+  "doi": "10.3102/00346543075003417",
+  "status": "OK",
+  "year": 2005,
+  "title": "Socioeconomic Status and Academic Achievement: A Meta-Analytic Review of Research",
+  "container": "Review of Educational Research"
+ },
+ {
+  "key": "perry2010",
+  "doi": "10.1177/016146811011200401",
+  "status": "OK",
+  "year": 2010,
+  "title": "Does the SES of the School Matter? An Examination of Socioeconomic Status and Student Achievement Using PISA 2003",
+  "container": "Teachers College Record: The Voice of Scholarship in Education"
+ },
+ {
+  "key": "delprato2026",
+  "doi": "10.1016/j.engappai.2026.115154",
+  "status": "OK",
+  "year": 2026,
+  "title": "Identifying the post-pandemic determinants of low performing students in Latin America through interpretable Machine Learning methods",
+  "container": "Engineering Applications of Artificial Intelligence"
+ },
+ {
+  "key": "liu2026",
+  "doi": "10.1186/s40536-026-00320-y",
+  "status": "OK",
+  "year": 2026,
+  "title": "Explainable AI for predicting and interpreting mathematics achievement: a cross-national analysis of PISA 2018",
+  "container": "Large-scale Assessments in Education"
+ },
+ {
+  "key": "frontiers2026lac",
+  "doi": "10.3389/feduc.2026.1810210",
+  "status": "OK",
+  "year": 2026,
+  "title": "Digital equity and socioeconomic gradients in PISA 2022 mathematics: an integrated equity-diagnostic framework for Latin America and the Caribbean",
+  "container": "Frontiers in Education"
+ },
+ {
+  "key": "frontiers2026ea",
+  "doi": "10.3389/fpsyg.2026.1840049",
+  "status": "OK",
+  "year": 2026,
+  "title": "Using machine learning to predict student mathematics performance in six East Asian countries: evidence from PISA 2022",
+  "container": "Frontiers in Psychology"
+ },
+ {
+  "key": "breiman2001",
+  "doi": "10.1023/A:1010933404324",
+  "status": "OK",
+  "year": 2001,
+  "title": "Random Forests",
+  "container": "Machine Learning"
+ },
+ {
+  "key": "yarkoni2017",
+  "doi": "10.1177/1745691617693393",
+  "status": "OK",
+  "year": 2017,
+  "title": "Choosing Prediction Over Explanation in Psychology: Lessons From Machine Learning",
+  "container": "Perspectives on Psychological Science"
+ },
+ {
+  "key": "gunnarsson2006",
+  "doi": "10.1093/wber/lhj003",
+  "status": "OK",
+  "year": 2006,
+  "title": "Child Labor and School Achievement in Latin America",
+  "container": "The World Bank Economic Review"
+ },
+ {
+  "key": "caro2016",
+  "doi": "10.1016/j.stueduc.2016.03.005",
+  "status": "OK",
+  "year": 2016,
+  "title": "Teaching strategies and differential effectiveness across learning contexts: Evidence from PISA 2012",
+  "container": "Studies in Educational Evaluation"
+ },
+ {
+  "key": "delprato2026covid",
+  "doi": "10.1016/j.ijedudev.2025.103483",
+  "status": "OK",
+  "year": 2026,
+  "title": "Effects of COVID-19 education policies on students\u2019 learning proficiency in Latin America\u2014Insights from PISA 2022",
+  "container": "International Journal of Educational Development"
+ },
+ {
+  "key": "delprato2025resil",
+  "doi": "10.2139/ssrn.5528993",
+  "status": "OK",
+  "year": 2025,
+  "title": "Drivers of students' academic resilience in Latin America-Insights based on PISA 2022 using an explainable machine learning approach",
+  "container": ""
+ },
+ {
+  "key": "zhu2025",
+  "doi": "10.1016/j.ijer.2025.102537",
+  "status": "OK",
+  "year": 2025,
+  "title": "Predictive insights into U.S. students\u2019 mathematics performance on PISA 2022 using ensemble tree-based machine learning models",
+  "container": "International Journal of Educational Research"
+ },
+ {
+  "key": "huang2024",
+  "doi": "10.3390/jintelligence12100093",
+  "status": "OK",
+  "year": 2024,
+  "title": "Applying Machine Learning and SHAP Method to Identify Key Influences on Middle-School Students\u2019 Mathematics Literacy Performance",
+  "container": "Journal of Intelligence"
+ },
+ {
+  "key": "lee2018",
+  "doi": "10.1016/j.lindif.2018.05.009",
+  "status": "OK",
+  "year": 2018,
+  "title": "Non-cognitive predictors of academic achievement: Evidence from TIMSS and PISA",
+  "container": "Learning and Individual Differences"
+ },
+ {
+  "key": "murillo2023",
+  "doi": "10.15366/reice2023.21.1.005",
+  "status": "OK",
+  "year": 2023,
+  "title": "Segregaci\u00f3n Escolar por Nivel Socioecon\u00f3mico en Educaci\u00f3n Primaria en Am\u00e9rica Latina y el Caribe",
+  "container": "REICE. Revista Iberoamericana sobre Calidad, Eficacia y Cambio en Educaci\u00f3n"
+ },
+ {
+  "key": "barroso2021",
+  "doi": "10.1037/bul0000307",
+  "status": "OK",
+  "year": 2021,
+  "title": "A meta-analysis of the relation between math anxiety and math achievement",
+  "container": "Psychological Bulletin"
+ }
+]

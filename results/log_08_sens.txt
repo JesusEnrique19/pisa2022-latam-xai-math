@@ -1,0 +1,15 @@
+{'spec': 'Main specification', 'n_students': 85466, 'n_countries': 12, 'cv_R2': np.float64(0.5505169739849757), 'top10': 'SCH_ESCS; MATHEFF; FEMALE; WORKPAY; ESCS; EXERPRAC; CURIOAGR; ANXMAT; COGACMCO; BELONG', 'jaccard_vs_main': 0.8181818181818182}
+{'spec': 'S1 + REPEAT, GRADE', 'n_students': 85466, 'n_countries': 12, 'cv_R2': np.float64(0.5669971751953332), 'top10': 'SCH_ESCS; MATHEFF; GRADE; FEMALE; WORKPAY; ESCS; EXERPRAC; ANXMAT; CURIOAGR; COGACMCO', 'jaccard_vs_main': 0.8181818181818182}
+{'spec': 'S2 13 countries, HOMEPOS for ESCS', 'n_students': 91579, 'n_countries': 13, 'cv_R2': np.float64(0.546833520743105), 'top10': 'SCH_HOMEPOS; HOMEPOS; MATHEFF; FEMALE; WORKPAY; ANXMAT; EXERPRAC; CURIOAGR; COGACMCO; RELATST', 'jaccard_vs_main': 0.6666666666666666}
+{'spec': 'S3 imputation 1', 'n_students': 85466, 'n_countries': 12, 'cv_R2': np.float64(0.5136120126625047), 'top10': 'SCH_ESCS; WORKPAY; MATHEFF; FEMALE; ESCS; EXERPRAC; ANXMAT; MISSSC; CURIOAGR; DURECEC', 'jaccard_vs_main': 0.6666666666666666}
+{'spec': 'S3 imputation 2', 'n_students': 85466, 'n_countries': 12, 'cv_R2': np.float64(0.5147080967678128), 'top10': 'SCH_ESCS; WORKPAY; FEMALE; MATHEFF; ESCS; EXERPRAC; ANXMAT; MISSSC; CURIOAGR; COGACRCO', 'jaccard_vs_main': 0.6666666666666666}
+{'spec': 'S3 imputation 3', 'n_students': 85466, 'n_countries': 12, 'cv_R2': np.float64(0.513298114671551), 'top10': 'SCH_ESCS; WORKPAY; FEMALE; MATHEFF; ESCS; EXERPRAC; ANXMAT; MISSSC; CURIOAGR; COGACRCO', 'jaccard_vs_main': 0.6666666666666666}
+{'spec': 'S3 imputation 4', 'n_students': 85466, 'n_countries': 12, 'cv_R2': np.float64(0.5136954542998702), 'top10': 'SCH_ESCS; WORKPAY; FEMALE; MATHEFF; ESCS; EXERPRAC; ANXMAT; MISSSC; CURIOAGR; COGACRCO', 'jaccard_vs_main': 0.6666666666666666}
+{'spec': 'S3 imputation 5', 'n_students': 85466, 'n_countries': 12, 'cv_R2': np.float64(0.5131073050321012), 'top10': 'SCH_ESCS; WORKPAY; FEMALE; MATHEFF; ESCS; EXERPRAC; ANXMAT; MISSSC; CURIOAGR; COGACRCO', 'jaccard_vs_main': 0.6666666666666666}
+{'spec': 'S4 ICT sub-sample (+ICT indices)', 'n_students': 47427, 'n_countries': 6, 'cv_R2': np.float64(0.5767181321329184), 'top10': 'SCH_ESCS; MATHEFF; ICTRES; FEMALE; WORKPAY; CURIOAGR; ANXMAT; ESCS; ICTEFFIC; ICTWKDY', 'jaccard_vs_main': 0.5384615384615384}
+                              spec  n_students  cv_R2  jaccard_vs_main
+                Main specification       85466  0.551            0.818
+                S1 + REPEAT, GRADE       85466  0.567            0.818
+ S2 13 countries, HOMEPOS for ESCS       91579  0.547            0.667
+S3 multiple imputation (m=5, mean)       85466  0.514            0.667
+  S4 ICT sub-sample (+ICT indices)       47427  0.577            0.538
