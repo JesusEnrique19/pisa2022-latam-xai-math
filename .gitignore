@@ -11,3 +11,5 @@ __pycache__/
 *.pyc
 .venv/
 fase2_plan_analisis.md
+informe_resultados.html
+informe_resultados.pdf
