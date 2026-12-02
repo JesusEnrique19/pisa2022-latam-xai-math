@@ -25,6 +25,6 @@ authors:
 version: "1.0.1"
 date-released: "2026-11-08"
 license: MIT
-doi: "10.5281/zenodo.24763134"
+doi: "10.5281/zenodo.24763133"
 repository-code: "https://github.com/JesusEnrique19/pisa2022-latam-xai-math"
 keywords: [PISA 2022, Latin America, mathematics achievement, explainable machine learning, SHAP, XGBoost]

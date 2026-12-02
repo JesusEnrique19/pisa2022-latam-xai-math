@@ -1,7 +1,7 @@
 # Beyond socioeconomic status: explainable ML of modifiable factors in mathematics achievement (PISA 2022, Latin America)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24763134.svg)](https://doi.org/10.5281/zenodo.24763134)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24763133.svg)](https://doi.org/10.5281/zenodo.24763133)
 
-Archived version: https://doi.org/10.5281/zenodo.24763134 · Repository: https://github.com/JesusEnrique19/pisa2022-latam-xai-math
+Archived version: https://doi.org/10.5281/zenodo.24763133 · Repository: https://github.com/JesusEnrique19/pisa2022-latam-xai-math
 
 Reproducible code for the paper. All numbers, tables and figures are produced by the scripts below.
 
