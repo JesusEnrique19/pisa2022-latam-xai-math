@@ -11,7 +11,7 @@ FIG.mkdir(exist_ok=True)
 INK, INK2, GRID = "#0b0b0b", "#52514e", "#e4e3df"
 S1, S2, S3 = "#2a78d6", "#eb6834", "#1baf7a"  # categorical slots 1-3 (validated all-pairs)
 SEQ = ["#cde2fb", "#9ec5f4", "#6da7ec", "#3987e5", "#256abf", "#184f95", "#0d366b"]
-GROUP_COLOR = {"Context": S1, "Modifiable": S2, "School": S3}
+GROUP_COLOR = {"Context": S1, "Student & classroom": S2, "School": S3}
 COUNTRY = {"ARG": "Argentina", "BRA": "Brazil", "CHL": "Chile", "COL": "Colombia", "CRI": "Costa Rica",
            "DOM": "Dominican Rep.", "GTM": "Guatemala", "MEX": "Mexico", "PAN": "Panama", "PER": "Peru",
            "PRY": "Paraguay", "SLV": "El Salvador", "URY": "Uruguay"}
@@ -26,7 +26,7 @@ plt.rcParams.update({
 
 def group(var):
     b = BLOCK_OF[var]
-    return "Modifiable" if b in MODIFIABLE_BLOCKS else ("School" if b == "School" else "Context")
+    return "Student & classroom" if b in MODIFIABLE_BLOCKS else ("School" if b == "School" else "Context")
 
 
 def save(fig, name):
@@ -88,7 +88,7 @@ save(fig, "fig3_shap_importance.png")
 # Fig 4 - dependence plots for the four most important modifiable factors
 sp = pd.read_parquet(RESULTS / "shap_pv1_sample.parquet")
 full = pd.read_csv(RESULTS / "table5_shap_importance.csv", index_col=0)
-mod = [v for v in full.index if group(v) == "Modifiable"][:4]
+mod = [v for v in full.index if group(v) == "Student & classroom"][:4]
 fig, axes = plt.subplots(2, 2, figsize=(7.5, 6), sharey=True)
 for ax, v in zip(axes.ravel(), mod):
     d = sp[[v, "shap_" + v, "w"]].dropna()

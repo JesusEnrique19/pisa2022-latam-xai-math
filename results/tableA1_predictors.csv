@@ -22,10 +22,10 @@ FEELSAFE,Feeling safe,School climate,-0.19,1.02,8.8
 SKIPPING,Skipping classes,Behaviours,0.4,0.49,6.61
 TARDYSD,Arriving late,Behaviours,0.66,0.74,9.92
 MISSSC,Missed >3 months of school,Behaviours,0.14,0.35,5.46
-WORKPAY,Paid work (days/week),Behaviours,2.51,3.37,10.81
-WORKHOME,Household work (days/week),Behaviours,5.85,3.59,9.24
-STUDYHMW,Homework (days/week),Behaviours,6.46,3.2,8.36
-EXERPRAC,Exercise/sport (days/week),Behaviours,5.25,3.74,9.29
+WORKPAY,Paid work (weekly frequency),Behaviours,2.51,3.37,10.81
+WORKHOME,Household work (weekly frequency),Behaviours,5.85,3.59,9.24
+STUDYHMW,Homework (weekly frequency),Behaviours,6.46,3.2,8.36
+EXERPRAC,Exercise/sport (weekly frequency),Behaviours,5.25,3.74,9.29
 PRIVATE,Private school,School,0.21,0.41,14.57
 COMMSIZE,Community size,School,3.03,1.32,6.45
 SCHSIZE,School size,School,821.02,815.03,9.3

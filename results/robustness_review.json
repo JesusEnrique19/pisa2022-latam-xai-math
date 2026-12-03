@@ -1,0 +1,177 @@
+{
+ "R1": {
+  "R2_PV1": 0.5461041211362277,
+  "R2_PV2_10_mean": 0.551151495182573,
+  "R2_PV2_10_min": 0.546387333690765,
+  "R2_PV2_10_max": 0.5534090955247638
+ },
+ "R2": {
+  "spearman_vs_main_min": 0.9899159663865545,
+  "spearman_vs_main_max": 0.9920550038197096,
+  "top10_overlap": [
+   9,
+   10,
+   9,
+   9,
+   9
+  ],
+  "core8_always_top8": true,
+  "max_cv_top15": 0.014902696013450623,
+  "median_cv_all": 0.008518513292074203
+ },
+ "R3": {
+  "top3_by_sample": [
+   [
+    "MATHEFFxSCH_ESCS",
+    "ANXMATxMATHEFF",
+    "MATHEFFxMATHEF21"
+   ],
+   [
+    "MATHEFFxSCH_ESCS",
+    "ANXMATxMATHEFF",
+    "MATHEFFxMATHEF21"
+   ],
+   [
+    "MATHEFFxSCH_ESCS",
+    "ANXMATxMATHEFF",
+    "MATHEFFxMATHEF21"
+   ],
+   [
+    "MATHEFFxSCH_ESCS",
+    "ANXMATxMATHEFF",
+    "MATHEFFxMATHEF21"
+   ],
+   [
+    "MATHEFFxSCH_ESCS",
+    "ANXMATxMATHEFF",
+    "MATHEFFxMATHEF21"
+   ]
+  ],
+  "MATHEFFxSCH_ESCS_first": 5
+ },
+ "R4": {
+  "curves": {
+   "MATHEFF": {
+    "max_range_across_PVs_points": 1.2845263481140137,
+    "curve_PV_means": [
+     -12.100000381469727,
+     -11.0,
+     -9.5,
+     -2.9000000953674316,
+     2.799999952316284,
+     6.699999809265137,
+     8.0,
+     8.5,
+     16.5,
+     27.5
+    ]
+   },
+   "WORKPAY": {
+    "max_range_across_PVs_points": 1.1667966842651367,
+    "curve_PV_means": [
+     5.900000095367432,
+     -4.599999904632568,
+     -6.5,
+     -8.199999809265137,
+     -8.300000190734863
+    ]
+   },
+   "EXERPRAC": {
+    "max_range_across_PVs_points": 0.8880271911621094,
+    "curve_PV_means": [
+     5.199999809265137,
+     5.5,
+     4.800000190734863,
+     3.799999952316284,
+     1.899999976158142,
+     -2.700000047683716,
+     -8.199999809265137
+    ]
+   },
+   "CURIOAGR": {
+    "max_range_across_PVs_points": 1.4057159423828125,
+    "curve_PV_means": [
+     -11.199999809265137,
+     -1.2000000476837158,
+     0.20000000298023224,
+     0.800000011920929,
+     1.600000023841858,
+     1.7000000476837158,
+     2.0999999046325684,
+     5.699999809265137,
+     8.199999809265137,
+     9.399999618530273
+    ]
+   }
+  },
+  "selfeff_top_decile_gap_high_minus_low_SES_school_by_PV": {
+   "PV1MATH": 10.568946838378906,
+   "PV2MATH": 10.125263214111328,
+   "PV3MATH": 10.003837585449219,
+   "PV4MATH": 10.650421142578125,
+   "PV5MATH": 10.671674728393555
+  }
+ },
+ "R5_population_weights": {
+  "cv_R2": 0.48562693804956936,
+  "top10": [
+   "SCH_ESCS",
+   "MATHEFF",
+   "FEMALE",
+   "ESCS",
+   "EXERPRAC",
+   "ANXMAT",
+   "WORKPAY",
+   "CURIOAGR",
+   "COGACRCO",
+   "MISSSC"
+  ],
+  "jaccard_vs_main": 0.6666666666666666,
+  "spearman_vs_main": 0.9379679144385026,
+  "core8_in_top10": [
+   "SCH_ESCS",
+   "MATHEFF",
+   "FEMALE",
+   "WORKPAY",
+   "ESCS",
+   "EXERPRAC",
+   "CURIOAGR",
+   "ANXMAT"
+  ]
+ },
+ "R6_excl_GTM_PRY_SLV": {
+  "cv_R2": 0.5260608522863454,
+  "top10": [
+   "SCH_ESCS",
+   "MATHEFF",
+   "WORKPAY",
+   "ESCS",
+   "FEMALE",
+   "CURIOAGR",
+   "EXERPRAC",
+   "ANXMAT",
+   "RELATST",
+   "COGACRCO"
+  ],
+  "jaccard_vs_main": 0.8181818181818182,
+  "spearman_vs_main": 0.9633307868601986,
+  "core8_in_top10": [
+   "SCH_ESCS",
+   "MATHEFF",
+   "FEMALE",
+   "WORKPAY",
+   "ESCS",
+   "EXERPRAC",
+   "CURIOAGR",
+   "ANXMAT"
+  ]
+ },
+ "R7": {
+  "R2_multilevel_unweighted": 0.47889395443959326,
+  "R2_ols_unweighted": 0.48067522226836334,
+  "R2_multilevel_senate_weighted": 0.46255178672921693,
+  "R2_ols_senate_weighted": 0.462648596945891,
+  "residual_ICC_mean": 0.12393966332803412,
+  "corr_pred_multilevel_ols": 0.998779914215859
+ }
+}

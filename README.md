@@ -25,6 +25,9 @@ Python 3.13. Run `pip install -r requirements.txt`. Everything runs on a laptop 
 | 09_figures.py | Figures 1–6 |
 | 11_descriptives.py | Table 1 and Table A1 |
 | 12_structural_missing.py | Robustness to indices not administered in some countries |
+| 14_robustness.py | Post hoc robustness checks: tuning on PV1, SHAP/interaction subsamples, PVs, population weights, excluding countries with missing indices |
+| 15_multilevel_baseline.py | Random-intercept linear baseline under the same school-grouped folds |
+| 13_build_docx.py | Builds the Word manuscript and supplementary file (local only) |
 | 10_verify_refs.py | Checks every reference DOI against Crossref |
 
 Pre-specified analysis plan: `docs/analysis_plan_prespecified_es.md` (Spanish). Results tables in `results/`, figures in `figures/`, TRIPOD+AI checklist and verified references in `manuscript/`.
