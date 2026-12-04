@@ -1,57 +1,56 @@
 # TRIPOD+AI reporting checklist (adapted to educational prediction)
 
-Reference: Collins et al. (2024), BMJ 385:e078378. TRIPOD+AI was written for clinical prediction models, so the clinical items are adapted (outcome = PISA mathematics score; "participants" = students).
-The "Where in manuscript" column is filled in once the manuscript is written; the "Evidence" column points to code and outputs.
+TRIPOD+AI (Collins et al., 2024, *BMJ*, 385, e078378) was written for clinical prediction models. Clinical items are adapted here: the outcome is the PISA 2022 mathematics score and the participants are 15-year-old students. Items that do not apply to an observational secondary analysis are marked "Not applicable".
 
-| # | Item | Where in manuscript | Evidence |
+| Item | Topic | How it is addressed | Location in manuscript |
 |---|---|---|---|
-| 1 | Title: identifies the prediction study, the population and the outcome | Title | — |
-| 2 | Abstract: structured summary | Abstract | — |
-| 3a | Background and rationale | Introduction | references_verified.txt |
-| 3b | Purpose of the models (explanatory and predictive, not individual decisions) | Introduction (last paragraph) | fase2_plan_analisis.md |
-| 3c | Known differences between subgroups (countries) | Introduction | OECD 2023 Vol I |
-| 4 | Objectives (RQ1–RQ4) | Introduction | fase2_plan_analisis.md |
-| 5a | Data source: PISA 2022, two-stage stratified sample | Methods: Data | 01, 02 |
-| 5b | Dates of data collection (2022) | Methods: Data | — |
-| 6a | Setting: 12 Latin American countries; Costa Rica excluded and why | Methods: Data | 03_build_dataset.py |
-| 6b | Eligibility: 15-year-old students with a valid school link | Methods: Data | 03 |
-| 6c | Treatments: not applicable (observational) | Methods | — |
-| 7 | Data preparation: indices, school-mean ESCS, senate weights | Methods: Variables | build_features.py, 03 |
-| 8a | Outcome: 10 plausible values in mathematics | Methods: Outcome | pisa_stats.py |
-| 8b | Outcome assessed blind to predictors (by design of the test) | Methods | — |
-| 9a | Predictors: 34 variables in 7 blocks; leakage exclusions (REPEAT, GRADE) | Methods; Table A1 | tableA1_predictors.csv |
-| 9b | Predictors measured before the outcome? Cross-sectional; state the limitation | Discussion: Limitations | — |
-| 10 | Sample size: 85,466 students and 3,714 schools; no a-priori calculation (secondary data) | Methods | table1_sample.csv |
-| 11 | Missing data: native XGBoost handling, mean imputation + indicators (M0), MI m=5 (S3), structurally missing indices | Methods; Sensitivity | 08 (S3), 12_structural_missing.py |
-| 12a | Analytic data: weighting, PV × BRR (Fay k = 0.5) | Methods: Statistical analysis | pisa_stats.py, table0 |
-| 12b | Predictors handled in the models: no transformation; one-hot for country | Methods | modeling.py |
-| 12c | Model type, building and tuning: OLS, XGBoost (Optuna, 30 trials), LightGBM | Methods | 05_tune_xgb.py, xgb_params.json |
-| 12d | Heterogeneity across countries: LOCO, country SHAP, Spearman | Methods | 06, 07 |
-| 12e | Performance measures: weighted R² and RMSE out-of-sample | Methods | modeling.py |
-| 12f | Model updating: not applicable | — | — |
-| 12g | Validation: GroupKFold by school (internal) and LOCO (external-like) | Methods | 06_cv_compare.py |
-| 13 | Class imbalance: not applicable (continuous outcome) | — | — |
-| 14 | Fairness: performance by country (LOCO); gender and ESCS as explicit predictors | Results; Discussion | table4_loco.csv |
-| 15 | Model output: score points; SHAP in points | Methods | — |
-| 16 | Differences between development and evaluation data: LOCO country shift | Results | table4_loco.csv |
-| 17 | Ethics: public anonymised data; no ethics approval required | Declarations | — |
-| 18a | Funding | Declarations | — |
-| 18b | Conflicts of interest | Declarations | — |
-| 18c | Protocol: pre-specified analysis plan (date) | Methods | fase2_plan_analisis.md |
-| 18d | Registration: not registered; plan archived with the code (Zenodo) | Declarations | — |
-| 18e | Data availability: OECD public files | Declarations | README.md |
-| 18f | Code availability: GitHub + Zenodo DOI | Declarations | README.md, requirements.txt |
-| 19 | Patient/public involvement: not applicable | — | — |
-| 20a | Participant flow: 91,579 → 85,466 (CRI excluded) | Results; Table 1 | table1_sample.csv |
-| 20b | Participant characteristics by country | Table 1 | table1_sample.csv |
-| 20c | Comparison of development/evaluation data | Table 1, LOCO | — |
-| 21 | Number of participants and outcome events per analysis | Tables 3, 4, 8 | — |
-| 22 | Full model: hyperparameters reported; code available | Appendix | xgb_params.json |
-| 23a | Performance with uncertainty (SD across PVs) | Table 3 | table3_cv_performance.csv |
-| 23b | Heterogeneity in performance across countries | Table 4; Fig 2b | table4_loco.csv |
-| 24 | Model updating results: not applicable | — | — |
-| 25 | Interpretation: associations, not causal effects | Discussion | — |
-| 26 | Limitations | Discussion | fase5_resultados.md |
-| 27a | Usability: not for individual decisions | Discussion | — |
-| 27b | Data quality issues: not-administered indices; self-report | Discussion | structural_missing.csv |
-| 27c | Future research | Conclusion | — |
+| 1 | Title | Identifies the design (cross-sectional), the modelling approach, the population and the outcome | Title |
+| 2 | Abstract | Structured abstract (Background, Methods, Results, Conclusions) | Abstract |
+| 3a | Background and rationale | Low and unequal achievement; limits of linear models and dichotomised outcomes | Section 1 |
+| 3b | Purpose of the models | Describe associations and out-of-sample predictive accuracy; not for decisions about individual students | Sections 1, 4.2 |
+| 3c | Known differences between groups | Country differences in achievement and in questionnaire administration | Sections 1, 2.2 |
+| 4 | Objectives | Four research questions (RQ1–RQ4) | Section 1 |
+| 5a | Data source | PISA 2022 public-use student and school files; two-stage stratified sample | Section 2.1 |
+| 5b | Dates of data collection | 2022 assessment cycle | Section 2.1 |
+| 6a | Setting | 12 Latin American countries; Costa Rica excluded from the main analysis (missing ESCS) | Section 2.1; Table 1 |
+| 6b | Eligibility | Students with a valid link to a sampled school | Section 2.1 |
+| 6c | Treatments | Not applicable (observational data) | — |
+| 7 | Data preparation | OECD questionnaire indices; school mean ESCS; senate weights | Sections 2.1, 2.2 |
+| 8a | Outcome | Mathematics score, ten plausible values combined with Rubin's rules | Sections 2.1, 2.2 |
+| 8b | Blinding of outcome assessment | Test scores are produced independently of the questionnaire predictors by design | — |
+| 9a | Predictors | 34 indices in seven blocks; grade repetition and grade excluded to avoid outcome leakage | Section 2.2; Additional file 1: Table S2 |
+| 9b | Timing of predictor measurement | Measured at the same time as the outcome (cross-sectional); stated as a limitation | Section 4.1 |
+| 10 | Sample size | 85,466 students in 3,714 schools; no a priori calculation (secondary data) | Section 2.1; Table 1 |
+| 11 | Missing data | Native handling in tree models; mean imputation with indicators in the linear model; multiple imputation as sensitivity analysis; structurally missing indices masked | Sections 2.2, 2.3, 2.5, 2.6 |
+| 12a | Analytic data and survey design | Weights, plausible values and Fay-BRR replicate weights; reproduction of published means | Section 2.1; Figure 1; Additional file 1: Table S1 |
+| 12b | Handling of predictors | No transformation in tree models; standardisation in the linear model; country indicators | Section 2.3 |
+| 12c | Model type, building and tuning | Linear baseline, XGBoost (Optuna, 30 trials), LightGBM (untuned) | Section 2.3 |
+| 12d | Heterogeneity across clusters | Leave-one-country-out validation; country-specific SHAP importance; Spearman correlations | Sections 2.4, 2.5 |
+| 12e | Performance measures | Weighted out-of-sample R² and RMSE | Section 2.4 |
+| 12f | Model updating | Not applicable | — |
+| 12g | Validation | Five-fold cross-validation grouped by school; leave-one-country-out validation | Section 2.4 |
+| 13 | Class imbalance | Not applicable (continuous outcome) | — |
+| 14 | Fairness | Performance by country; gender and socioeconomic status examined as predictors | Sections 3.1–3.3 |
+| 15 | Model output | Predicted score points; SHAP values in score points | Section 2.5 |
+| 16 | Development versus evaluation data | Country shift assessed by leave-one-country-out validation | Section 3.1 |
+| 17 | Ethics | Public, anonymised data; no further approval required | Section 2.1 |
+| 18a | Funding | No external funding | Declarations |
+| 18b | Competing interests | None | Declarations |
+| 18c | Protocol | Analysis plan written before model training and archived with the code | Section 2.7 |
+| 18d | Registration | Not registered | Section 2.7 |
+| 18e | Data availability | OECD public-use files | Declarations |
+| 18f | Code availability | Archived code repository with persistent identifier | Section 2.7; Declarations |
+| 19 | Public involvement | Not applicable | — |
+| 20a | Participant flow | 91,579 students in 13 countries; 85,466 in 12 countries after excluding Costa Rica | Section 2.1 |
+| 20b | Participant characteristics | Weighted descriptive statistics by country | Table 1 |
+| 20c | Development versus evaluation characteristics | Country-level descriptives and leave-one-country-out results | Table 1; Additional file 1: Table S3 |
+| 21 | Number of participants per analysis | Reported for every specification | Tables 1, 4 |
+| 22 | Full model | Hyperparameters reported; code archived | Section 2.3; Section 2.7 |
+| 23a | Performance with uncertainty | SD across plausible values | Table 2 |
+| 23b | Heterogeneity in performance | R² and bias by held-out country | Section 3.1; Figure 2b; Additional file 1: Table S3 |
+| 24 | Model updating results | Not applicable | — |
+| 25 | Interpretation | Associations, not causal effects | Sections 1, 4 |
+| 26 | Limitations | Ten limitations listed | Section 4.1 |
+| 27a | Usability | Not intended for decisions about individual students | Section 4.2 |
+| 27b | Data quality | Non-administered indices; self-reported questionnaire data | Sections 2.2, 4, 4.1 |
+| 27c | Future research | Longitudinal and experimental designs | Sections 4.2, 5 |
